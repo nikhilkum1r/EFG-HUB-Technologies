@@ -47,7 +47,7 @@ This public repository serves two purposes:
 | **Estimated Value of Unpaid Work** | **USD $3,000** *(estimated value of technical work delivered without upfront payment or signed agreement — unpaid)* |
 | **Verified Source Dates** | Project docs & git commits span `2026-12-02` to `2026-12-27` (see [Timeline](#3-incident-account--timeline)) |
 | **Application Stack** | Laravel 13 · PHP `^8.3` / 8.4 · Vue 3.5 SPA · Blade Admin · Tailwind CSS 4 · Sanctum · Spatie Permission · Pest 5 |
-| **Repo Size (Tracked)** | 676 tracked files (built `app/public/build/`, `vendor/`, `node_modules/`, secrets & encrypted KYC excluded) |
+| **Repo Size (Tracked)** | 678 tracked files (built `app/public/build/`, `vendor/`, `node_modules/`, secrets & encrypted KYC excluded) |
 
 ---
 
@@ -136,6 +136,12 @@ flowchart TD
 | **`+971 50 813 4003`** | Business account — *"Welcome to EFG-HUB Technologies!"* | October, 2026 | `https://efghub.ae/` · `Abraj Al Mamzar block A` | *Vehicle, aircraft and boat · Travel and transport · Other business* — Opening message claimed existing source code had domain restrictions preventing go-live and requested urgent website/cybersecurity help. | [[1]](#ref-1)[[12]](#ref-12) |
 | **`+971 56 653 2000`** | Business account — display name **`EFG`** | August, 2025 | Not listed on profile | *Product/service* — Saturday 11:41 pm messages: *"Hi how are you I hope you're doing well"* / *"My husband asks me to chat with you"* / *"About the website"*, followed by a voice note. | [[13]](#ref-13) |
 
+#### Archived WhatsApp Business Screenshots (Sidebar & Thumbnails Redacted)
+
+| `+971 50 813 4003` — EFG-HUB Technologies (`https://efghub.ae/`) | `+971 56 653 2000` — EFG |
+|---|---|
+| ![WhatsApp Business +971 50 813 4003 — EFG-HUB Technologies](assets/evidence/whatsapp-efghub-971508134003.jpg) | ![WhatsApp Business +971 56 653 2000 — EFG](assets/evidence/whatsapp-efg-971566532000.jpg) |
+
 - **Public Description:** Presents itself as a multi-division business ecosystem and digital integration enterprise headquartered in Dubai, United Arab Emirates (Office 206, Abraj Al Mamzar Building, Block A, Al Ittihad Road, Dubai, UAE), listing divisions including AI/Cybersecurity, Technical Solutions, Corporate Services, Logistics, Training, Vision & Media, Afro Market, and Automotive [[1]](#ref-1)[[2]](#ref-2)[[9]](#ref-9).
 - **Independent Verification Portals:** Anyone evaluating claims or trade licenses from a Dubai-based entity should independently verify active registration details on the official **Invest in Dubai** portal (`https://app.invest.dubai.ae/`) [[10]](#ref-10) and the UAE Ministry of Economy **National Economic Register** (`https://www.economy.gov.ae/`) [[11]](#ref-11).
 - **Author's Experience Summary:** Despite the polished corporate branding and urgent cyberattack claim, the engagement resulted in unverified, unpaid work that exposed the author's own Cloudflare and Oracle Cloud accounts to third-party banking brand/UI complaints. The author considers this engagement a scam and warns other developers to independently verify everything before engaging.
@@ -198,7 +204,7 @@ Even inside the project's own files, multiple verifiable indicators prove there 
 | Route files | `4` (`web.php`, `api.php`, `admin.php`, `console.php`) | [`app/routes/`](app/routes/) |
 | Project documentation files | `22` Markdown files | [`app/docs/`](app/docs/) |
 | Blueprint PDFs (archived) | `3` readable PDFs | [`docs/blueprints/`](docs/blueprints/) |
-| Total tracked files | `676` (`app/public/build/` gitignored; rebuilt via `npm run build`) | Repository root |
+| Total tracked files | `678` (`app/public/build/` gitignored; rebuilt via `npm run build`) | Repository root |
 
 ### 6.3 System Architecture
 
@@ -361,10 +367,10 @@ To protect privacy, security, and third-party intellectual property, the followi
 10. <a id="ref-10"></a> **Invest in Dubai — Official Business License Search (DET):** https://app.invest.dubai.ae/
 11. <a id="ref-11"></a> **UAE Ministry of Economy — National Economic Register (NER):** https://www.economy.gov.ae/
 
-### First-Hand Contact Records (Screenshots Kept Private)
+### First-Hand Contact Records (Archived & Redacted)
 
-12. <a id="ref-12"></a> **WhatsApp Business Contact Record — `+971 50 813 4003` (EFG-HUB Technologies):** Business account joined October 2026; lists website `https://efghub.ae/`, address `Abraj Al Mamzar block A`, category *Vehicle, aircraft and boat · Travel and transport · Other business*, and opening outreach regarding an unfinished website with reported domain restrictions. Raw screenshot omitted from the public repository to avoid exposing chat-sidebar metadata and thumbnail previews; logged in [`docs/EVIDENCE_INVENTORY.md`](docs/EVIDENCE_INVENTORY.md).
-13. <a id="ref-13"></a> **WhatsApp Business Contact Record — `+971 56 653 2000` (EFG):** Business account joined August 2025; category *Product/service*, Saturday 11:41 pm follow-up messages (*"My husband asks me to chat with you"* / *"About the website"*) and voice note. Raw screenshot omitted from the public repository to avoid exposing chat-sidebar metadata; logged in [`docs/EVIDENCE_INVENTORY.md`](docs/EVIDENCE_INVENTORY.md).
+12. <a id="ref-12"></a> **WhatsApp Business Contact Screenshot — `+971 50 813 4003` (EFG-HUB Technologies):** [`assets/evidence/whatsapp-efghub-971508134003.jpg`](assets/evidence/whatsapp-efghub-971508134003.jpg) — Business account joined October 2026; lists website `https://efghub.ae/`, address `Abraj Al Mamzar block A`, category *Vehicle, aircraft and boat · Travel and transport · Other business*, and opening outreach regarding an unfinished website with reported domain restrictions. Left chat sidebar cropped and media-preview thumbnails redacted; checksum in [`docs/EVIDENCE_INVENTORY.md`](docs/EVIDENCE_INVENTORY.md).
+13. <a id="ref-13"></a> **WhatsApp Business Contact Screenshot — `+971 56 653 2000` (EFG):** [`assets/evidence/whatsapp-efg-971566532000.jpg`](assets/evidence/whatsapp-efg-971566532000.jpg) — Business account joined August 2025; category *Product/service*, Saturday 11:41 pm follow-up messages (*"My husband asks me to chat with you"* / *"About the website"*) and voice note. Left chat sidebar cropped; checksum in [`docs/EVIDENCE_INVENTORY.md`](docs/EVIDENCE_INVENTORY.md).
 
 ### Internal Repository Documents & Primary Evidence
 

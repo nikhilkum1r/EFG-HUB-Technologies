@@ -12,6 +12,13 @@ This document records the cryptographic checksums of the archived PDF blueprints
 | `Banking_Back_Office_Final_Master_Blueprint_V3.pdf` | 21 | `147fac7203274dbd16f7cd3a7a7b78be894972e244464f7ed749adfb744e9fbc` | Supersedes V2 (`19 December 2026`). Page 1 states: *"Not the proprietary documentation of any named bank."* |
 | `Banking Back-Office Final Master Blueprint V3 – Developer Handover.pdf` | 30 | `d5896b55d50f7233a7fa6853835979c27c3e1ff2a8278e58d9a3dff84395562f` | Developer handover specification (`19 December 2026`). Page 1 states: *"Not the proprietary documentation of any named bank."* |
 
+### Archived WhatsApp Business Screenshots (`assets/evidence/`)
+
+| File | Size | SHA-256 Checksum | Redaction Applied |
+|---|---:|---|---|
+| `whatsapp-efghub-971508134003.jpg` | 223 KB | `61f7512ee08ea07e524fefe96c52d6badc3671daf8362250fa133189b609f86d` | Left blurred chat sidebar cropped (`x=655..1920`); `Media, links and docs` thumbnail strip redacted |
+| `whatsapp-efg-971566532000.jpg` | 201 KB | `d1f770f7134741ac3ed56e2fa53768b1da3cd9d0e6383d56db595dc2e6cc91c6` | Left blurred chat sidebar cropped (`x=655..1920`) |
+
 ---
 
 ## 2. Sanitized Application Source Metrics (`app/`)
@@ -55,4 +62,3 @@ The following personal infrastructure identifiers were replaced inside the stage
 | `onlinebankingubs/.git/` | Nested Repo | External upstream git history not belonging to this archive |
 | `WhatsApp Image 2026-12-25 at 9.57.10 PM.jpeg` | Third-Party Trademark | Standalone image of the UBS three-keys symbol & red wordmark; omitted from public repo to respect trademark rights |
 | `639320792673658853.pdf` | Unverified Document | Truncated/mixed PDF+HTML file (`%%EOF` missing) that could not be safely audited for private personal information |
-| Raw WhatsApp Business screenshots (`+971 50 813 4003`, `+971 56 653 2000`) | Privacy / Chat Metadata | Key details transcribed & cited in `README.md` (`[12]`, `[13]`); raw UI screenshots omitted to avoid exposing blurred chat-list metadata and embedded thumbnail previews |
