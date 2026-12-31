@@ -41,13 +41,14 @@ This public repository serves two purposes:
 |---|---|
 | **Subject Entity** | EFG-HUB Technologies (`https://efghub.ae/`) [[1]](#ref-1)[[2]](#ref-2) |
 | **Reported WhatsApp Numbers** | `+971 50 813 4003` (EFG-HUB Technologies Business) & `+971 56 653 2000` (EFG Business) [[12]](#ref-12)[[13]](#ref-13) |
+| **Source-Code Sender Email** | `efgambe@gmail.com` (sent `efghub.zip`, 98 MB, via WeTransfer on `25 Dec 2026, 22:05`) [[14]](#ref-14) |
 | **Legitimate Brand Implicated** | UBS Group AG (`https://en.wikipedia.org/wiki/UBS`) [[3]](#ref-3) — unaffiliated trademark owner |
 | **Infrastructure Impacted** | Author's **personal** Oracle Cloud (OCI) instance & **personal** Cloudflare account (registered in the author's own name) |
 | **Pre-Work Payment / Verification** | None — author began emergency work immediately without charging any rupees or verifying client/trademark ownership |
 | **Estimated Value of Unpaid Work** | **USD $3,000** *(estimated value of technical work delivered without upfront payment or signed agreement — unpaid)* |
 | **Verified Source Dates** | Project docs & git commits span `2026-12-02` to `2026-12-27` (see [Timeline](#3-incident-account--timeline)) |
 | **Application Stack** | Laravel 13 · PHP `^8.3` / 8.4 · Vue 3.5 SPA · Blade Admin · Tailwind CSS 4 · Sanctum · Spatie Permission · Pest 5 |
-| **Repo Size (Tracked)** | 678 tracked files (built `app/public/build/`, `vendor/`, `node_modules/`, secrets & encrypted KYC excluded) |
+| **Repo Size (Tracked)** | 680 tracked files (built `app/public/build/`, `vendor/`, `node_modules/`, secrets & encrypted KYC excluded) |
 
 ---
 
@@ -98,7 +99,8 @@ flowchart TD
    - `[TO BE UPDATED — exact calendar dates of first message and follow-up]`
 2. **Immediate Unverified Work (Zero Upfront Fee):** `[TO BE UPDATED — exact start date]`
    - Trusting the urgency of the claim, the author did not conduct due diligence, did not check legal trademark clearance, and did not ask for any rupees or advance payment before beginning work.
-3. **Code Assessment & Deployment on Personal Infrastructure:** `2026-12-25` – `2026-12-27` (verified from workspace file timestamps)
+3. **Code Assessment & Deployment on Personal Infrastructure:** `2026-12-25` (`22:05`) – `2026-12-27` (verified from WeTransfer email & workspace timestamps)
+   - Source code archive **`efghub.zip`** (`98 MB`, note: `"Source code"`) was received via WeTransfer from **`efgambe@gmail.com`** on **Friday, 25 December 2026 at 22:05** (TLS signed by `wetransfer.com`; expired `26 December 2026`) [[14]](#ref-14).
    - The author worked on the provided Laravel 13 banking-style source code, built Docker/Nginx reverse-proxy configs ([`app/deploy/oci/`](app/deploy/oci/) and [`app/deploy/aws/`](app/deploy/aws/)), added reverse-proxy trust hardening ([`app/bootstrap/app.php`](app/bootstrap/app.php)), and deployed the application using the **author's own Oracle Cloud (OCI) server and Cloudflare account** registered in the author's name.
 4. **Site Running & Payment Requested:** `[TO BE UPDATED — exact date]`
    - After deployment, the website operated normally. The estimated value of the completed technical work was **USD $3,000** (delivered without any upfront deposit or signed agreement and left unpaid). When the author subsequently requested payment, issues suddenly surfaced.
@@ -120,7 +122,8 @@ flowchart TD
 | `2026-12-05` | Phase 04 Account Opening, KYC & e-signature completed; Phase 06 merged | [`app/docs/README.md`](app/docs/README.md) |
 | `2026-12-13` | Phase 07 Application Review & Account Activation completed; `DECIMAL(20,4)` chosen | [`app/docs/README.md`](app/docs/README.md) |
 | `2026-12-19` | Banking Back-Office Blueprint V2 and Final Master Blueprint V3 issued (explicitly marked generic reference models, not any named bank) | [`docs/blueprints/`](docs/blueprints/) |
-| `2026-12-25` – `2026-12-27` | Source archive handed over; Docker/Nginx deployment bundles (`oci`, `aws`), proxy hardening, media URL fix, and non-red palette updates created | [`app/deploy/`](app/deploy/), [`app/bootstrap/app.php`](app/bootstrap/app.php), [`app/resources/css/app.css`](app/resources/css/app.css) |
+| `2026-12-25 22:05` | `efghub.zip` (`98 MB`, note: *"Source code"*) delivered via WeTransfer from **`efgambe@gmail.com`** (expires `2026-12-26`) | [[14]](#ref-14) |
+| `2026-12-25` – `2026-12-27` | Source archive unpacked; Docker/Nginx deployment bundles (`oci`, `aws`), proxy hardening, media URL fix, and non-red palette updates created | [`app/deploy/`](app/deploy/), [`app/bootstrap/app.php`](app/bootstrap/app.php), [`app/resources/css/app.css`](app/resources/css/app.css) |
 
 ---
 
@@ -141,6 +144,12 @@ flowchart TD
 | `+971 50 813 4003` — EFG-HUB Technologies (`https://efghub.ae/`) | `+971 56 653 2000` — EFG |
 |---|---|
 | ![WhatsApp Business +971 50 813 4003 — EFG-HUB Technologies](assets/evidence/whatsapp-efghub-971508134003.jpg) | ![WhatsApp Business +971 56 653 2000 — EFG](assets/evidence/whatsapp-efg-971566532000.jpg) |
+
+#### Archived Source-Code Delivery Email (WeTransfer — `efgambe@gmail.com`, `25 Dec 2026, 22:05`)
+
+| Verified Email Headers (`to:` & Download Link Redacted) | Email Body (`efghub.zip` — 98 MB, *"Source code"*) |
+|---|---|
+| ![WeTransfer headers from efgambe@gmail.com](assets/evidence/wetransfer-efgambe-headers.jpg) | ![WeTransfer body from efgambe@gmail.com](assets/evidence/wetransfer-efgambe-body.png) |
 
 - **Public Description:** Presents itself as a multi-division business ecosystem and digital integration enterprise headquartered in Dubai, United Arab Emirates (Office 206, Abraj Al Mamzar Building, Block A, Al Ittihad Road, Dubai, UAE), listing divisions including AI/Cybersecurity, Technical Solutions, Corporate Services, Logistics, Training, Vision & Media, Afro Market, and Automotive [[1]](#ref-1)[[2]](#ref-2)[[9]](#ref-9).
 - **Independent Verification Portals:** Anyone evaluating claims or trade licenses from a Dubai-based entity should independently verify active registration details on the official **Invest in Dubai** portal (`https://app.invest.dubai.ae/`) [[10]](#ref-10) and the UAE Ministry of Economy **National Economic Register** (`https://www.economy.gov.ae/`) [[11]](#ref-11).
@@ -204,7 +213,7 @@ Even inside the project's own files, multiple verifiable indicators prove there 
 | Route files | `4` (`web.php`, `api.php`, `admin.php`, `console.php`) | [`app/routes/`](app/routes/) |
 | Project documentation files | `22` Markdown files | [`app/docs/`](app/docs/) |
 | Blueprint PDFs (archived) | `3` readable PDFs | [`docs/blueprints/`](docs/blueprints/) |
-| Total tracked files | `678` (`app/public/build/` gitignored; rebuilt via `npm run build`) | Repository root |
+| Total tracked files | `680` (`app/public/build/` gitignored; rebuilt via `npm run build`) | Repository root |
 
 ### 6.3 System Architecture
 
@@ -371,17 +380,18 @@ To protect privacy, security, and third-party intellectual property, the followi
 
 12. <a id="ref-12"></a> **WhatsApp Business Contact Screenshot — `+971 50 813 4003` (EFG-HUB Technologies):** [`assets/evidence/whatsapp-efghub-971508134003.jpg`](assets/evidence/whatsapp-efghub-971508134003.jpg) — Business account joined October 2026; lists website `https://efghub.ae/`, address `Abraj Al Mamzar block A`, category *Vehicle, aircraft and boat · Travel and transport · Other business*, and opening outreach regarding an unfinished website with reported domain restrictions. Left chat sidebar cropped and media-preview thumbnails redacted; checksum in [`docs/EVIDENCE_INVENTORY.md`](docs/EVIDENCE_INVENTORY.md).
 13. <a id="ref-13"></a> **WhatsApp Business Contact Screenshot — `+971 56 653 2000` (EFG):** [`assets/evidence/whatsapp-efg-971566532000.jpg`](assets/evidence/whatsapp-efg-971566532000.jpg) — Business account joined August 2025; category *Product/service*, Saturday 11:41 pm follow-up messages (*"My husband asks me to chat with you"* / *"About the website"*) and voice note. Left chat sidebar cropped; checksum in [`docs/EVIDENCE_INVENTORY.md`](docs/EVIDENCE_INVENTORY.md).
+14. <a id="ref-14"></a> **WeTransfer Source-Code Delivery Email — `efgambe@gmail.com` (`25 Dec 2026, 22:05`):** [`assets/evidence/wetransfer-efgambe-headers.jpg`](assets/evidence/wetransfer-efgambe-headers.jpg) and [`assets/evidence/wetransfer-efgambe-body.png`](assets/evidence/wetransfer-efgambe-body.png) — Verified `WeTransfer <noreply@wetransfer.com>` message (TLS signed by `wetransfer.com`, `reply-to: efgambe@gmail.com`) delivering `efghub.zip` (`1 item, 98 MB`, note: *"Source code"*, expires `26 December 2026`). Browser chrome, Gmail sidebars, recipient email, and download URL redacted; checksums in [`docs/EVIDENCE_INVENTORY.md`](docs/EVIDENCE_INVENTORY.md).
 
 ### Internal Repository Documents & Primary Evidence
 
-14. [`app/docs/README.md`](app/docs/README.md) — Project tracker, tech stack, MOU §3.2 / §8.5 UBS prohibition, open decision `D1`.
-15. [`app/docs/reference/design-concept.md`](app/docs/reference/design-concept.md) — Documented analysis of three UBS reference URLs sent by the client (`2026-12-03`).
-16. [`app/docs/phase-01-discovery-architecture.md`](app/docs/phase-01-discovery-architecture.md) — Phase 01 log referencing the UBS URL study and architecture decisions.
-17. [`app/.github/workflows/deploy.yml`](app/.github/workflows/deploy.yml) — Deployment workflow (originally `/var/www/ubsonlinebanking/`, changed to `/var/www/efghub/`).
-18. [`app/resources/css/app.css`](app/resources/css/app.css) — Brand palette neutralization comments (*"Deliberately not red (no UBS look)"*).
-19. [`app/tests/Feature/Seeders/CmsSeederTest.php`](app/tests/Feature/Seeders/CmsSeederTest.php) — Automated test asserting seeded content never mentions UBS.
-20. [`app/deploy/aws/.env.aws.example`](app/deploy/aws/.env.aws.example) — `REPLACE_WITH_NON_UBS_DOMAIN` template placeholders.
-21. [`docs/blueprints/complete_banking_backend_functional_blueprint_v2.pdf`](docs/blueprints/complete_banking_backend_functional_blueprint_v2.pdf) — Blueprint V2 (22 pages, dated `19 December 2026`).
-22. [`docs/blueprints/Banking_Back_Office_Final_Master_Blueprint_V3.pdf`](docs/blueprints/Banking_Back_Office_Final_Master_Blueprint_V3.pdf) — Final Master Blueprint V3 (21 pages, dated `19 December 2026`).
-23. [`docs/blueprints/Banking Back-Office Final Master Blueprint V3 – Developer Handover.pdf`](docs/blueprints/Banking%20Back-Office%20Final%20Master%20Blueprint%20V3%20%E2%80%93%20Developer%20Handover.pdf) — Developer Handover Edition V3 (30 pages, dated `19 December 2026`).
-24. [`docs/EVIDENCE_INVENTORY.md`](docs/EVIDENCE_INVENTORY.md) — Complete inventory, SHA-256 checksums, and redaction log for all included and excluded artifacts.
+15. [`app/docs/README.md`](app/docs/README.md) — Project tracker, tech stack, MOU §3.2 / §8.5 UBS prohibition, open decision `D1`.
+16. [`app/docs/reference/design-concept.md`](app/docs/reference/design-concept.md) — Documented analysis of three UBS reference URLs sent by the client (`2026-12-03`).
+17. [`app/docs/phase-01-discovery-architecture.md`](app/docs/phase-01-discovery-architecture.md) — Phase 01 log referencing the UBS URL study and architecture decisions.
+18. [`app/.github/workflows/deploy.yml`](app/.github/workflows/deploy.yml) — Deployment workflow (originally `/var/www/ubsonlinebanking/`, changed to `/var/www/efghub/`).
+19. [`app/resources/css/app.css`](app/resources/css/app.css) — Brand palette neutralization comments (*"Deliberately not red (no UBS look)"*).
+20. [`app/tests/Feature/Seeders/CmsSeederTest.php`](app/tests/Feature/Seeders/CmsSeederTest.php) — Automated test asserting seeded content never mentions UBS.
+21. [`app/deploy/aws/.env.aws.example`](app/deploy/aws/.env.aws.example) — `REPLACE_WITH_NON_UBS_DOMAIN` template placeholders.
+22. [`docs/blueprints/complete_banking_backend_functional_blueprint_v2.pdf`](docs/blueprints/complete_banking_backend_functional_blueprint_v2.pdf) — Blueprint V2 (22 pages, dated `19 December 2026`).
+23. [`docs/blueprints/Banking_Back_Office_Final_Master_Blueprint_V3.pdf`](docs/blueprints/Banking_Back_Office_Final_Master_Blueprint_V3.pdf) — Final Master Blueprint V3 (21 pages, dated `19 December 2026`).
+24. [`docs/blueprints/Banking Back-Office Final Master Blueprint V3 – Developer Handover.pdf`](docs/blueprints/Banking%20Back-Office%20Final%20Master%20Blueprint%20V3%20%E2%80%93%20Developer%20Handover.pdf) — Developer Handover Edition V3 (30 pages, dated `19 December 2026`).
+25. [`docs/EVIDENCE_INVENTORY.md`](docs/EVIDENCE_INVENTORY.md) — Complete inventory, SHA-256 checksums, and redaction log for all included and excluded artifacts.
