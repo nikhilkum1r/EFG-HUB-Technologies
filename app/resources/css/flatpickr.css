@@ -1,0 +1,81 @@
+/* Flatpickr in the site's theme tokens, so it follows light and dark. */
+.flatpickr-calendar {
+    background: var(--bk-card);
+    border: 1px solid var(--bk-line);
+    border-radius: 12px;
+    box-shadow: 0 12px 32px rgb(11 37 69 / 0.14);
+    font-family: inherit;
+}
+
+.flatpickr-calendar::before,
+.flatpickr-calendar::after {
+    display: none;
+}
+
+.flatpickr-months .flatpickr-month,
+.flatpickr-current-month .flatpickr-monthDropdown-months,
+.flatpickr-current-month input.cur-year,
+span.flatpickr-weekday,
+.flatpickr-day,
+.flatpickr-time input,
+.flatpickr-time .flatpickr-time-separator {
+    color: var(--bk-heading);
+    fill: var(--bk-heading);
+}
+
+.flatpickr-current-month .flatpickr-monthDropdown-months option {
+    background: var(--bk-card);
+}
+
+span.flatpickr-weekday {
+    color: var(--bk-muted);
+    font-weight: 500;
+}
+
+.flatpickr-months .flatpickr-prev-month,
+.flatpickr-months .flatpickr-next-month {
+    fill: var(--bk-heading);
+    color: var(--bk-heading);
+}
+
+.flatpickr-months .flatpickr-prev-month:hover svg,
+.flatpickr-months .flatpickr-next-month:hover svg {
+    fill: var(--bk-accent);
+}
+
+.flatpickr-day {
+    border-radius: 8px;
+}
+
+.flatpickr-day:hover,
+.flatpickr-day:focus {
+    background: var(--bk-chip-hover);
+    border-color: var(--bk-chip-hover);
+}
+
+.flatpickr-day.today {
+    border-color: var(--bk-accent);
+}
+
+.flatpickr-day.selected,
+.flatpickr-day.selected:hover {
+    background: var(--bk-cta);
+    border-color: var(--bk-cta);
+    color: var(--bk-on-accent);
+}
+
+.flatpickr-day.prevMonthDay,
+.flatpickr-day.nextMonthDay,
+.flatpickr-day.flatpickr-disabled,
+.flatpickr-day.flatpickr-disabled:hover {
+    color: var(--bk-faint);
+}
+
+.flatpickr-calendar.hasTime .flatpickr-time {
+    border-top: 1px solid var(--bk-line);
+}
+
+.flatpickr-time input:hover,
+.flatpickr-time input:focus {
+    background: var(--bk-chip);
+}

@@ -1,0 +1,44 @@
+# Secrets & credentials (NEVER commit)
+.env
+.env.*
+!.env.example
+!.env.oci.example
+!.env.aws.example
+*.pem
+*.key
+*accessKeys*
+*.p12
+*.pfx
+
+# Databases & private KYC storage
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.enc
+app/storage/app/private/kyc/
+app/storage/app/public/media/
+app/storage/logs/*.log
+app/storage/framework/cache/data/*
+app/storage/framework/sessions/*
+app/storage/framework/testing/*
+app/storage/framework/views/*.php
+!app/storage/**/.gitkeep
+
+# Dependencies & caches
+vendor/
+node_modules/
+app/bootstrap/cache/*.php
+app/public/hot
+app/public/storage
+
+# Oversized archives
+*.zip
+*.tar.gz
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+.claude/

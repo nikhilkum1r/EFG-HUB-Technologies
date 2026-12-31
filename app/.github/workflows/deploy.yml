@@ -1,0 +1,104 @@
+name: Deploy Laravel to DigitalOcean
+
+on:
+  push:
+    branches:
+      - dev
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # Dependencies and assets are built here, on the runner, and shipped
+      # ready to run -- the droplet needs neither composer nor node.
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          extensions: mbstring, intl, gd, exif, bcmath, pdo_mysql, zip
+          tools: composer:v2
+
+      - name: Install PHP dependencies
+        run: composer install --no-dev --prefer-dist --optimize-autoloader --no-interaction --no-progress --no-scripts
+
+      # Tailwind scans vendor/ (pagination views), so this runs after composer.
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Build assets
+        run: |
+          npm ci
+          npm run build
+
+      - name: Setup SSH
+        run: |
+          mkdir -p ~/.ssh
+          echo "${{ secrets.DEPLOY_SSH_KEY }}" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          ssh-keyscan -H "${{ secrets.DEPLOY_HOST }}" >> ~/.ssh/known_hosts
+
+      # Leading slashes anchor each exclude to the project root. Excluded
+      # paths are also protected from --delete, which keeps the server's
+      # .env, uploads (storage/) and the public/storage symlink intact.
+      - name: Deploy files
+        run: |
+          rsync -az --delete \
+            --exclude="/.git/" \
+            --exclude="/.github/" \
+            --exclude="/.env" \
+            --exclude="/.ai" \
+            --exclude="/.claude" \
+            --exclude="/CLAUDE.md" \
+            --exclude="/AGENTS.md" \
+            --exclude="/storage/" \
+            --exclude="/public/storage" \
+            --exclude="/public/hot" \
+            --exclude="/node_modules/" \
+            -e "ssh -i ~/.ssh/deploy_key -o StrictHostKeyChecking=yes" \
+            ./ "${{ secrets.DEPLOY_USER }}@${{ secrets.DEPLOY_HOST }}:/var/www/efghub/"
+
+      - name: Run Laravel deployment commands
+        run: |
+          ssh -i ~/.ssh/deploy_key \
+            -o StrictHostKeyChecking=yes \
+            "${{ secrets.DEPLOY_USER }}@${{ secrets.DEPLOY_HOST }}" << 'EOF'
+
+          set -e
+
+          cd /var/www/efghub
+
+          # composer ran with --no-scripts on the runner, so discover the
+          # packages here, against the server's own .env.
+          php artisan package:discover --ansi
+
+          php artisan migrate --force
+
+          php artisan optimize:clear
+          php artisan config:cache
+          php artisan route:cache
+          php artisan view:cache
+
+          # No-op once the link exists; rsync no longer deletes it.
+          php artisan storage:link
+
+          # Uploaded videos are re-encoded by App\Jobs\OptimizeUploadedVideo
+          # on the queue, so the worker has to pick up the new code. This is
+          # a no-op when no worker is running -- but then videos are never
+          # optimized, so the droplet needs a supervisor-managed
+          # `php artisan queue:work` and the ffmpeg binary installed.
+          php artisan queue:restart
+
+          php artisan o:clear
+          php artisan config:cache
+
+          chown -R www-data:www-data storage bootstrap/cache
+          chmod -R 775 storage bootstrap/cache
+
+          EOF

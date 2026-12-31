@@ -1,0 +1,119 @@
+services:
+  app:
+    build:
+      context: ../..
+      dockerfile: deploy/oci/Dockerfile
+      target: runtime
+    image: efghub-app:latest
+    container_name: efghub-app
+    restart: unless-stopped
+    mem_limit: 256m
+    env_file:
+      - ../../.env
+    volumes:
+      - efghub_storage_public:/var/www/html/storage/app/public
+      - efghub_storage_private:/var/www/html/storage/app/private
+      - efghub_storage_logs:/var/www/html/storage/logs
+      - efghub_sqlite:/var/www/html/database/sqlite
+    networks:
+      - efghub_net
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  web:
+    build:
+      context: ../..
+      dockerfile: deploy/oci/Dockerfile
+      target: web
+    image: efghub-web:latest
+    container_name: efghub-web
+    restart: unless-stopped
+    mem_limit: 32m
+    depends_on:
+      - app
+    ports:
+      - "127.0.0.1:8085:80"
+    volumes:
+      - efghub_storage_public:/var/www/html/storage/app/public:ro
+    networks:
+      - efghub_net
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # Optional low-RAM MariaDB 11.4 (enable with: docker compose --profile mariadb up -d)
+  # Note: host has 954 MiB RAM total + 4 GiB swap, and <co-hosted-app> uses ~170 MiB.
+  db:
+    profiles: ["mariadb"]
+    image: mariadb:11.4
+    container_name: efghub-db
+    restart: unless-stopped
+    mem_limit: 256m
+    command:
+      - --innodb-buffer-pool-size=64M
+      - --innodb-log-buffer-size=8M
+      - --performance-schema=OFF
+      - --max-connections=30
+      - --skip-name-resolve
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+    environment:
+      MARIADB_DATABASE: ${DB_DATABASE:-efghub}
+      MARIADB_USER: ${DB_USERNAME:-efghub}
+      MARIADB_PASSWORD: ${DB_PASSWORD:-}
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-}
+    volumes:
+      - efghub_mariadb:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+    networks:
+      - efghub_net
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "2"
+
+  # Optional queue worker (enable with: docker compose --profile queue up -d)
+  queue:
+    profiles: ["queue"]
+    image: efghub-app:latest
+    container_name: efghub-queue
+    restart: unless-stopped
+    mem_limit: 128m
+    depends_on:
+      - app
+    env_file:
+      - ../../.env
+    command: ["php", "artisan", "queue:work", "--sleep=5", "--tries=3", "--max-time=3600"]
+    volumes:
+      - efghub_storage_public:/var/www/html/storage/app/public
+      - efghub_storage_private:/var/www/html/storage/app/private
+      - efghub_storage_logs:/var/www/html/storage/logs
+      - efghub_sqlite:/var/www/html/database/sqlite
+    networks:
+      - efghub_net
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "2"
+
+networks:
+  efghub_net:
+    driver: bridge
+
+volumes:
+  efghub_storage_public:
+  efghub_storage_private:
+  efghub_storage_logs:
+  efghub_sqlite:
+  efghub_mariadb:
