@@ -75,7 +75,7 @@ When I later requested payment after getting the website running properly, and t
 
 ## 3. Incident Account & Timeline
 
-> **Verification Note:** Exact dates derived from repository files and git history are stated as verified facts. Where external chat messages, payment requests, or Cloudflare/Oracle notice emails live outside this repository, clean `[TO BE UPDATED]` placeholders are used rather than inventing details.
+> **Verification Note:** This final report documents all available evidence from the repository, archived screenshots, the WeTransfer handover email, and the author's first-hand account. No unverified dates, quotes, or notice IDs have been added.
 
 ### Incident Flow
 
@@ -96,16 +96,15 @@ flowchart TD
    - Opening message received verbatim:
      > *"Dear Team, Greetings from EFG-HUB Technologies. We are currently looking for a professional and reliable agency with combined expertise in website development, cybersecurity and domain protection for a potential long-term collaboration. We have an ongoing website development project that our current developer has been unable to complete. We have the existing source code, but the developer has reported that our domain is experiencing certain restrictions, preventing the website from going live. Our immediate priorities are as follows:"* [[12]](#ref-12)
    - Follow-up contact also arrived on WhatsApp Business from **`+971 56 653 2000`** (display name *EFG*, joined August 2025) stating *"My husband asks me to chat with you"* / *"About the website"* (Saturday, 11:41 pm, followed by a voice note) [[13]](#ref-13).
-   - `[TO BE UPDATED — exact calendar dates of first message and follow-up]`
-2. **Immediate Unverified Work (Zero Upfront Fee):** `[TO BE UPDATED — exact start date]`
+2. **Immediate Unverified Work (Zero Upfront Fee):**
    - Trusting the urgency of the claim, the author did not conduct due diligence, did not check legal trademark clearance, and did not ask for any rupees or advance payment before beginning work.
 3. **Code Assessment & Deployment on Personal Infrastructure:** `2026-12-25` (`22:05`) – `2026-12-27` (verified from WeTransfer email & workspace timestamps)
    - Source code archive **`efghub.zip`** (`98 MB`, note: `"Source code"`) was received via WeTransfer from **`efgambe@gmail.com`** on **Friday, 25 December 2026 at 22:05** (TLS signed by `wetransfer.com`; expired `26 December 2026`) [[14]](#ref-14).
    - The author worked on the provided Laravel 13 banking-style source code, built Docker/Nginx reverse-proxy configs ([`app/deploy/oci/`](app/deploy/oci/) and [`app/deploy/aws/`](app/deploy/aws/)), added reverse-proxy trust hardening ([`app/bootstrap/app.php`](app/bootstrap/app.php)), and deployed the application using the **author's own Oracle Cloud (OCI) server and Cloudflare account** registered in the author's name.
-4. **Site Running & Payment Requested:** `[TO BE UPDATED — exact date]`
+4. **Site Running & Payment Requested:**
    - After deployment, the website operated normally. The estimated value of the completed technical work was **USD $3,000** (delivered without any upfront deposit or signed agreement and left unpaid). When the author subsequently requested payment, issues suddenly surfaced.
-5. **Cloudflare & Oracle Cloud (OCI) Notices:** `[TO BE UPDATED — exact notice date(s), ticket/case ID(s), and redacted excerpt]`
-   - The author received messages/warnings regarding **Cloudflare** and **Oracle Cloud (OCI)** stating that the website's UI and naming corresponded to an existing third-party company (**UBS** [[3]](#ref-3)). Because both accounts were registered in the author's own name, the compliance and suspension risk landed directly on the author.
+5. **Cloudflare & Oracle Cloud (OCI) Notices:**
+   - Shortly thereafter, the author received messages/warnings regarding **Cloudflare** and **Oracle Cloud (OCI)** stating that the website's UI and naming corresponded to an existing third-party company (**UBS** [[3]](#ref-3)). Because both accounts were registered in the author's own name, the compliance and suspension risk landed directly on the author.
 6. **Post-Incident Research & Realization:**
    - Researching the name, UI, and internal codebase clues revealed that **UBS Group AG** [[3]](#ref-3) is a major, legitimate Swiss banking institution with strict anti-phishing and trademark protections [[5]](#ref-5)[[6]](#ref-6), and that the author had been tricked into supporting a scam operation without compensation.
 7. **Public Documentation & Redaction:** `2026-12-31`
