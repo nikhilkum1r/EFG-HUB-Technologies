@@ -55,3 +55,4 @@ The following personal infrastructure identifiers were replaced inside the stage
 | `onlinebankingubs/.git/` | Nested Repo | External upstream git history not belonging to this archive |
 | `WhatsApp Image 2026-12-25 at 9.57.10 PM.jpeg` | Third-Party Trademark | Standalone image of the UBS three-keys symbol & red wordmark; omitted from public repo to respect trademark rights |
 | `639320792673658853.pdf` | Unverified Document | Truncated/mixed PDF+HTML file (`%%EOF` missing) that could not be safely audited for private personal information |
+| Raw WhatsApp Business screenshots (`+971 50 813 4003`, `+971 56 653 2000`) | Privacy / Chat Metadata | Key details transcribed & cited in `README.md` (`[12]`, `[13]`); raw UI screenshots omitted to avoid exposing blurred chat-list metadata and embedded thumbnail previews |

@@ -40,6 +40,7 @@ This public repository serves two purposes:
 | Item | Summary |
 |---|---|
 | **Subject Entity** | EFG-HUB Technologies (`https://efghub.ae/`) [[1]](#ref-1)[[2]](#ref-2) |
+| **Reported WhatsApp Numbers** | `+971 50 813 4003` (EFG-HUB Technologies Business) & `+971 56 653 2000` (EFG Business) [[12]](#ref-12)[[13]](#ref-13) |
 | **Legitimate Brand Implicated** | UBS Group AG (`https://en.wikipedia.org/wiki/UBS`) [[3]](#ref-3) — unaffiliated trademark owner |
 | **Infrastructure Impacted** | Author's **personal** Oracle Cloud (OCI) instance & **personal** Cloudflare account (registered in the author's own name) |
 | **Pre-Work Payment / Verification** | None — author began emergency work immediately without charging any rupees or verifying client/trademark ownership |
@@ -88,8 +89,12 @@ flowchart TD
 
 ### Step-by-Step Account
 
-1. **Initial Contact (Urgent "Cyberattack" Claim):** `[TO BE UPDATED — exact contact date & channel]`
-   - The author was contacted by representatives linked to **EFG-HUB Technologies** (`https://efghub.ae/`) [[1]](#ref-1) claiming their website was experiencing a cyberattack and urgently needed fixing and deployment.
+1. **Initial Contact (Urgent "Cyberattack" / Domain Restriction Claim):**
+   - Contacted on WhatsApp Business by **`+971 50 813 4003`** (profile name *EFG-HUB Technologies*, website `https://efghub.ae/`, address *Abraj Al Mamzar block A*, joined October 2026) [[1]](#ref-1)[[12]](#ref-12).
+   - Opening message received verbatim:
+     > *"Dear Team, Greetings from EFG-HUB Technologies. We are currently looking for a professional and reliable agency with combined expertise in website development, cybersecurity and domain protection for a potential long-term collaboration. We have an ongoing website development project that our current developer has been unable to complete. We have the existing source code, but the developer has reported that our domain is experiencing certain restrictions, preventing the website from going live. Our immediate priorities are as follows:"* [[12]](#ref-12)
+   - Follow-up contact also arrived on WhatsApp Business from **`+971 56 653 2000`** (display name *EFG*, joined August 2025) stating *"My husband asks me to chat with you"* / *"About the website"* (Saturday, 11:41 pm, followed by a voice note) [[13]](#ref-13).
+   - `[TO BE UPDATED — exact calendar dates of first message and follow-up]`
 2. **Immediate Unverified Work (Zero Upfront Fee):** `[TO BE UPDATED — exact start date]`
    - Trusting the urgency of the claim, the author did not conduct due diligence, did not check legal trademark clearance, and did not ask for any rupees or advance payment before beginning work.
 3. **Code Assessment & Deployment on Personal Infrastructure:** `2026-12-25` – `2026-12-27` (verified from workspace file timestamps)
@@ -123,6 +128,13 @@ flowchart TD
 ### 4.1 EFG-HUB Technologies (Reported Contact Entity)
 
 - **Official Websites Listed:** `https://efghub.ae/` [[1]](#ref-1) and `https://efghubtech.com/` [[2]](#ref-2).
+- **WhatsApp Business Contact Numbers Documented in Screenshots:**
+
+| WhatsApp Number | Display / Profile Details | Join Date | Website / Address Listed | Category & Observed Message | Source |
+|---|---|---|---|---|---|
+| **`+971 50 813 4003`** | Business account — *"Welcome to EFG-HUB Technologies!"* | October, 2026 | `https://efghub.ae/` · `Abraj Al Mamzar block A` | *Vehicle, aircraft and boat · Travel and transport · Other business* — Opening message claimed existing source code had domain restrictions preventing go-live and requested urgent website/cybersecurity help. | [[1]](#ref-1)[[12]](#ref-12) |
+| **`+971 56 653 2000`** | Business account — display name **`EFG`** | August, 2025 | Not listed on profile | *Product/service* — Saturday 11:41 pm messages: *"Hi how are you I hope you're doing well"* / *"My husband asks me to chat with you"* / *"About the website"*, followed by a voice note. | [[13]](#ref-13) |
+
 - **Public Description:** Presents itself as a multi-division business ecosystem and digital integration enterprise headquartered in Dubai, United Arab Emirates (Office 206, Abraj Al Mamzar Building, Block A, Al Ittihad Road, Dubai, UAE), listing divisions including AI/Cybersecurity, Technical Solutions, Corporate Services, Logistics, Training, Vision & Media, Afro Market, and Automotive [[1]](#ref-1)[[2]](#ref-2)[[9]](#ref-9).
 - **Independent Verification Portals:** Anyone evaluating claims or trade licenses from a Dubai-based entity should independently verify active registration details on the official **Invest in Dubai** portal (`https://app.invest.dubai.ae/`) [[10]](#ref-10) and the UAE Ministry of Economy **National Economic Register** (`https://www.economy.gov.ae/`) [[11]](#ref-11).
 - **Author's Experience Summary:** Despite the polished corporate branding and urgent cyberattack claim, the engagement resulted in unverified, unpaid work that exposed the author's own Cloudflare and Oracle Cloud accounts to third-party banking brand/UI complaints. The author considers this engagement a scam and warns other developers to independently verify everything before engaging.
@@ -328,16 +340,21 @@ To protect privacy, security, and third-party intellectual property, the followi
 10. <a id="ref-10"></a> **Invest in Dubai — Official Business License Search (DET):** https://app.invest.dubai.ae/
 11. <a id="ref-11"></a> **UAE Ministry of Economy — National Economic Register (NER):** https://www.economy.gov.ae/
 
+### First-Hand Contact Records (Screenshots Kept Private)
+
+12. <a id="ref-12"></a> **WhatsApp Business Contact Record — `+971 50 813 4003` (EFG-HUB Technologies):** Business account joined October 2026; lists website `https://efghub.ae/`, address `Abraj Al Mamzar block A`, category *Vehicle, aircraft and boat · Travel and transport · Other business*, and opening outreach regarding an unfinished website with reported domain restrictions. Raw screenshot omitted from the public repository to avoid exposing chat-sidebar metadata and thumbnail previews; logged in [`docs/EVIDENCE_INVENTORY.md`](docs/EVIDENCE_INVENTORY.md).
+13. <a id="ref-13"></a> **WhatsApp Business Contact Record — `+971 56 653 2000` (EFG):** Business account joined August 2025; category *Product/service*, Saturday 11:41 pm follow-up messages (*"My husband asks me to chat with you"* / *"About the website"*) and voice note. Raw screenshot omitted from the public repository to avoid exposing chat-sidebar metadata; logged in [`docs/EVIDENCE_INVENTORY.md`](docs/EVIDENCE_INVENTORY.md).
+
 ### Internal Repository Documents & Primary Evidence
 
-12. [`app/docs/README.md`](app/docs/README.md) — Project tracker, tech stack, MOU §3.2 / §8.5 UBS prohibition, open decision `D1`.
-13. [`app/docs/reference/design-concept.md`](app/docs/reference/design-concept.md) — Documented analysis of three UBS reference URLs sent by the client (`2026-12-03`).
-14. [`app/docs/phase-01-discovery-architecture.md`](app/docs/phase-01-discovery-architecture.md) — Phase 01 log referencing the UBS URL study and architecture decisions.
-15. [`app/.github/workflows/deploy.yml`](app/.github/workflows/deploy.yml) — Deployment workflow (originally `/var/www/ubsonlinebanking/`, changed to `/var/www/efghub/`).
-16. [`app/resources/css/app.css`](app/resources/css/app.css) — Brand palette neutralization comments (*"Deliberately not red (no UBS look)"*).
-17. [`app/tests/Feature/Seeders/CmsSeederTest.php`](app/tests/Feature/Seeders/CmsSeederTest.php) — Automated test asserting seeded content never mentions UBS.
-18. [`app/deploy/aws/.env.aws.example`](app/deploy/aws/.env.aws.example) — `REPLACE_WITH_NON_UBS_DOMAIN` template placeholders.
-19. [`docs/blueprints/complete_banking_backend_functional_blueprint_v2.pdf`](docs/blueprints/complete_banking_backend_functional_blueprint_v2.pdf) — Blueprint V2 (22 pages, dated `19 December 2026`).
-20. [`docs/blueprints/Banking_Back_Office_Final_Master_Blueprint_V3.pdf`](docs/blueprints/Banking_Back_Office_Final_Master_Blueprint_V3.pdf) — Final Master Blueprint V3 (21 pages, dated `19 December 2026`).
-21. [`docs/blueprints/Banking Back-Office Final Master Blueprint V3 – Developer Handover.pdf`](docs/blueprints/Banking%20Back-Office%20Final%20Master%20Blueprint%20V3%20%E2%80%93%20Developer%20Handover.pdf) — Developer Handover Edition V3 (30 pages, dated `19 December 2026`).
-22. [`docs/EVIDENCE_INVENTORY.md`](docs/EVIDENCE_INVENTORY.md) — Complete inventory, SHA-256 checksums, and redaction log for all included and excluded artifacts.
+14. [`app/docs/README.md`](app/docs/README.md) — Project tracker, tech stack, MOU §3.2 / §8.5 UBS prohibition, open decision `D1`.
+15. [`app/docs/reference/design-concept.md`](app/docs/reference/design-concept.md) — Documented analysis of three UBS reference URLs sent by the client (`2026-12-03`).
+16. [`app/docs/phase-01-discovery-architecture.md`](app/docs/phase-01-discovery-architecture.md) — Phase 01 log referencing the UBS URL study and architecture decisions.
+17. [`app/.github/workflows/deploy.yml`](app/.github/workflows/deploy.yml) — Deployment workflow (originally `/var/www/ubsonlinebanking/`, changed to `/var/www/efghub/`).
+18. [`app/resources/css/app.css`](app/resources/css/app.css) — Brand palette neutralization comments (*"Deliberately not red (no UBS look)"*).
+19. [`app/tests/Feature/Seeders/CmsSeederTest.php`](app/tests/Feature/Seeders/CmsSeederTest.php) — Automated test asserting seeded content never mentions UBS.
+20. [`app/deploy/aws/.env.aws.example`](app/deploy/aws/.env.aws.example) — `REPLACE_WITH_NON_UBS_DOMAIN` template placeholders.
+21. [`docs/blueprints/complete_banking_backend_functional_blueprint_v2.pdf`](docs/blueprints/complete_banking_backend_functional_blueprint_v2.pdf) — Blueprint V2 (22 pages, dated `19 December 2026`).
+22. [`docs/blueprints/Banking_Back_Office_Final_Master_Blueprint_V3.pdf`](docs/blueprints/Banking_Back_Office_Final_Master_Blueprint_V3.pdf) — Final Master Blueprint V3 (21 pages, dated `19 December 2026`).
+23. [`docs/blueprints/Banking Back-Office Final Master Blueprint V3 – Developer Handover.pdf`](docs/blueprints/Banking%20Back-Office%20Final%20Master%20Blueprint%20V3%20%E2%80%93%20Developer%20Handover.pdf) — Developer Handover Edition V3 (30 pages, dated `19 December 2026`).
+24. [`docs/EVIDENCE_INVENTORY.md`](docs/EVIDENCE_INVENTORY.md) — Complete inventory, SHA-256 checksums, and redaction log for all included and excluded artifacts.
