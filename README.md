@@ -44,6 +44,7 @@ This public repository serves two purposes:
 | **Legitimate Brand Implicated** | UBS Group AG (`https://en.wikipedia.org/wiki/UBS`) [[3]](#ref-3) — unaffiliated trademark owner |
 | **Infrastructure Impacted** | Author's **personal** Oracle Cloud (OCI) instance & **personal** Cloudflare account (registered in the author's own name) |
 | **Pre-Work Payment / Verification** | None — author began emergency work immediately without charging any rupees or verifying client/trademark ownership |
+| **Estimated Value of Unpaid Work** | **USD $3,000** *(estimated value of technical work delivered without upfront payment or signed agreement — unpaid)* |
 | **Verified Source Dates** | Project docs & git commits span `2026-12-02` to `2026-12-27` (see [Timeline](#3-incident-account--timeline)) |
 | **Application Stack** | Laravel 13 · PHP `^8.3` / 8.4 · Vue 3.5 SPA · Blade Admin · Tailwind CSS 4 · Sanctum · Spatie Permission · Pest 5 |
 | **Repo Size (Tracked)** | 676 tracked files (built `app/public/build/`, `vendor/`, `node_modules/`, secrets & encrypted KYC excluded) |
@@ -59,7 +60,7 @@ I want to be completely honest and take responsibility for my own mistakes in th
 When I was contacted with an urgent claim that a website was under a cyberattack, I acted purely out of urgency and a desire to help fix the problem quickly:
 
 - I **did not verify** the company's legal ownership of the platform, domain, or branding before opening the codebase.
-- I **did not ask for any rupees or upfront payment** before starting technical cleanup, hardening, and deployment work.
+- I **did not ask for any rupees or upfront payment** before starting technical cleanup, hardening, and deployment work — delivering an estimated **USD $3,000** worth of unpaid technical work.
 - I **did not review** the full brand/trademark history of the UI and domain before putting the site onto my own cloud server and Cloudflare account.
 
 When I later requested payment after getting the website running properly, and then received warnings/messages tied to **Cloudflare** and **Oracle Cloud (OCI)** flagging that the UI and naming resembled/belonged to **UBS** [[3]](#ref-3), I researched the situation and realized I had been tricked into working for a scam — and worse, I had placed my own name, my own Cloudflare account, and my own Oracle Cloud account at risk.
@@ -99,8 +100,8 @@ flowchart TD
    - Trusting the urgency of the claim, the author did not conduct due diligence, did not check legal trademark clearance, and did not ask for any rupees or advance payment before beginning work.
 3. **Code Assessment & Deployment on Personal Infrastructure:** `2026-12-25` – `2026-12-27` (verified from workspace file timestamps)
    - The author worked on the provided Laravel 13 banking-style source code, built Docker/Nginx reverse-proxy configs ([`app/deploy/oci/`](app/deploy/oci/) and [`app/deploy/aws/`](app/deploy/aws/)), added reverse-proxy trust hardening ([`app/bootstrap/app.php`](app/bootstrap/app.php)), and deployed the application using the **author's own Oracle Cloud (OCI) server and Cloudflare account** registered in the author's name.
-4. **Site Running & Payment Requested:** `[TO BE UPDATED — exact date & requested amount]`
-   - After deployment, the website operated normally. When the author subsequently requested payment for the completed work, issues suddenly surfaced.
+4. **Site Running & Payment Requested:** `[TO BE UPDATED — exact date]`
+   - After deployment, the website operated normally. The estimated value of the completed technical work was **USD $3,000** (delivered without any upfront deposit or signed agreement and left unpaid). When the author subsequently requested payment, issues suddenly surfaced.
 5. **Cloudflare & Oracle Cloud (OCI) Notices:** `[TO BE UPDATED — exact notice date(s), ticket/case ID(s), and redacted excerpt]`
    - The author received messages/warnings regarding **Cloudflare** and **Oracle Cloud (OCI)** stating that the website's UI and naming corresponded to an existing third-party company (**UBS** [[3]](#ref-3)). Because both accounts were registered in the author's own name, the compliance and suspension risk landed directly on the author.
 6. **Post-Incident Research & Realization:**
@@ -290,6 +291,26 @@ Because **both the Cloudflare account and the Oracle Cloud (OCI) account belonge
 ---
 
 ## 9. Lessons Learned & Developer Verification Checklist
+
+> **Golden Rule — Urgency Is NOT Verification:**
+> If **anyone** calls or messages asking for *"urgent work"* or claiming an *"emergency cyberattack,"* **first verify everything, then start work** — never the other way around. This single mistake cost me an estimated **USD $3,000** in unpaid work and put my own Cloudflare and Oracle Cloud accounts at risk.
+
+### 9.1 Core Lessons Learned: What This Incident Taught Me
+
+1. **Phone / Call Urgency Is a Red Flag, Not Proof:**
+   - Scammers rely on urgent calls, "cyberattack" claims, and emotional pressure so you rush in without asking basic questions. Treat unexpected urgency as a reason to **slow down and verify**, never to skip verification.
+2. **Never Do USD $3,000 Worth of Work Without a Deposit & Contract:**
+   - The estimated value of the work completed here was **USD $3,000**, yet I started immediately without charging a single rupee upfront or securing a signed written agreement. Without a clear scope, written authorization, and milestone deposit, you have zero protection for your time, money, or legal exposure.
+3. **Verify Client Identity, Domain & Trademarks Before Opening Code:**
+   - Before writing or fixing a single line, verify the business license on official government portals (such as **Invest in Dubai** [[10]](#ref-10) and the **UAE National Economic Register** [[11]](#ref-11)), inspect reference URLs, check git history and old deployment paths, and scan CSS colors/logos/brand assets for third-party trademarks.
+4. **Never Deploy an Unverified Client's App on Your Personal Accounts:**
+   - Because both the **Cloudflare** and **Oracle Cloud (OCI)** accounts were registered in my own name, every abuse notice, brand complaint, and suspension risk landed directly on **me**. Always require clients to provision their own cloud, DNS, domain, and SMTP accounts in their own legal name.
+5. **Preserve Evidence & Check Compliance Before Go-Live:**
+   - Keep dated copies of messages, commit diffs, checksums, and provider policy requirements before putting any system live — and double-check Acceptable Use Policies (Cloudflare [[7]](#ref-7), Oracle Cloud [[8]](#ref-8)) before exposing any URL to the public internet.
+6. **Walk Away Immediately From Any Bank / Brand Impersonation:**
+   - If a project looks like a real, regulated bank (such as **UBS** [[3]](#ref-3)) without independently verifiable licensing and written authorization from that institution, **stop immediately and refuse to deploy** — no payment or urgency is worth the risk.
+
+### 9.2 Pre-Engagement Verification Checklist
 
 If someone contacts you urgently claiming *"our website is under cyberattack — fix and deploy it right now!"*, **stop and run this checklist before writing a single line of code**:
 
